@@ -1,0 +1,7 @@
+{
+  "name": "DeckMaster KS",
+  "description": "AI Fundraising Coach - Prepare your pitch, simulate investor meetings, and get funded.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
